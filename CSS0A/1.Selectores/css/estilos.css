@@ -1,0 +1,57 @@
+/* *selector de etiqueta */
+h2{
+    color: steelblue;
+}
+
+.borde{
+    border: 1px solid black;
+}
+
+#section{
+    border: 1px solid black;
+}
+
+.titulo{
+    text-align: center;
+}
+
+.😁{
+    color: darkblue;
+}
+
+.😂{
+    border: 1px solid black;
+    font-size: 20px;
+}
+
+/* Seleccionar elemento por sus atributos */
+
+/* todos los atributos h2 que tengan una clase */
+h2[class]{
+    font-size: 6px;
+}
+
+/* Quita el subrayado a los elemento que contengan un atributo href */
+[href]{
+    text-decoration: none;
+}
+
+[href="https://alexcgdesign.com/inicio"]{
+    color: darkred;
+}
+
+/* Darle color a los lementos que tengan al prinicio hsttps */
+[href^="hsttps"]{
+    color: darkolivegreen;
+}
+
+/* Darle color a los lementos que tengan al al final org */
+[href$="org"]{
+    background: steelblue;
+    color: white;
+}
+
+/* Que contenga esa palabra en cualquier punto */
+[href*="alexcgdesign"]{
+    background: darksalmon;
+}

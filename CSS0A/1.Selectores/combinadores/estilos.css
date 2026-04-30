@@ -1,0 +1,105 @@
+/* Si quieres darle a 2 o mas elemento las mismas propiedades */
+h2, a, p {
+    color: indigo;
+}
+
+h2, h3 {
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* descendiente , no importa si es hijo driecto etc*/
+/* no importa la descendencia pero tiene que estar dentro */
+.contenedor p {
+    color: coral;
+
+}
+
+/* hijos directo */
+
+.contenedor>p{
+    color: coral;
+}
+
+
+/* elemento nav que tenga la clase contenedor */
+nav.contenedor{
+    background: steelblue;
+}
+
+.contenedor a{
+    text-decoration: none;
+    color: firebrick;
+}
+
+.contenedor>a{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Agrega un color gold al elemento p que esta enseguida del elemento h2 */
+/* Hermanos adyacentes */
+h2+p{
+    color: gold;
+}
+
+/* Selecciona a todos los elemento no solo al adyacente */
+h3~p{
+    color: indigo;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* h2,h3{
+    font-size: 25px;
+    font-family: 'Arial';
+}
+
+.contenedor a{
+    text-decoration: none;
+    color: firebrick;
+}
+
+.contenedor>a{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+h2+p{
+    color: gold;
+}
+
+h3~p{
+    color: indigo;
+} */
